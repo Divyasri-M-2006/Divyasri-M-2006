@@ -6,7 +6,7 @@
 *Building practical software and research-driven intelligent systems.*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://divyasri-m-2006.github.io/Divyasri_M_Portfolio/)
-[![GitHub](https://shields.io)](https://github.com/Divyasri-M-2006)
+[![GitHub](https://img.shields.io/badge/GitHub-Divyasri--M-181717?style=for-the-badge&logo=github)](https://github.com/AAQUIL-16)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyasri.m28@gmail.com)
 
 
