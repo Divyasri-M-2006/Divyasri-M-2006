@@ -46,6 +46,7 @@ I'm pursuing an **Integrated M.Tech in Software Engineering (2023–2028)** at *
 | **[Liver Cancer ML](https://divyasri-m-2006.github.io/Divyasri_M_Portfolio/)** | Multiclass liver MRI image classification using DenseNet121 and explainability with Grad-CAM. | Python, TensorFlow, DenseNet121 |
 | **[StudySpotVIT–Self_Learned](https://divyasri-m-2006.github.io/Divyasri_M_Portfolio/)** | Adaptive library seat recommendation concept with self-learning edge intelligence and persistent noise monitoring. | ESP32, Android, Firebase, IoT |
 | **[VIT Lost & Found Hub](https://divyasri-m-2006.github.io/Divyasri_M_Portfolio/)** | Campus Android application for reporting, finding, and claiming lost belongings. | Android, Firebase |
+| **[PhotoEnhance AI](https://github.com/Divyasri-M-2006/ai-photo-enhancer)** | Privacy-focused AI-powered image enhancement platform featuring image upscaling, face restoration, and batch processing using browser-based computer vision models. | React, TypeScript, ONNX Runtime, WebGPU, Supabase |
 
 > More projects and demonstrations: **[Explore my portfolio](https://divyasri-m-2006.github.io/Divyasri_M_Portfolio/)** · **[Browse my repositories](https://github.com/Divyasri-M-2006?tab=repositories)**
 
